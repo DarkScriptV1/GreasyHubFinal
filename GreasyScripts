@@ -1,0 +1,79 @@
+-- 🌿 GAG Hub 🌿 - Credits: GreasyScripts0
+local OrionLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/jensonhirst/Orion/main/source"))()
+
+-- Create main window
+local Window = OrionLib:MakeWindow({
+    Name = "🌿 GAG Hub 🌿 - Credits: GreasyScripts0",
+    HidePremium = true,
+    IntroEnabled = false,
+})
+
+-- ===== Main Tab =====
+local MainTab = Window:MakeTab({
+    Name = "Main",
+    Icon = "rbxassetid://4483345998", -- optional icon
+    PremiumOnly = false
+})
+
+MainTab:AddButton({
+    Name = "❄️ Freeze Trade Scam",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastefy.app/rutpRCbS/raw"))()
+    end
+})
+
+MainTab:AddButton({
+    Name = "🐾 Pet Leveller",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastefy.app/RraBQtXf/raw"))()
+    end
+})
+
+MainTab:AddButton({
+    Name = "🥚 Egg ESP Predictor",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastefy.app/hG520JBP/raw"))()
+    end
+})
+
+MainTab:AddButton({
+    Name = "Pet Weight Changer 🔥",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastefy.app/f25wWRli/raw"))()
+    end
+})
+
+MainTab:AddButton({
+    Name = "Greasy Dupe Script 🪄",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastefy.app/p7qEO5oj/raw"))()
+    end
+})
+
+MainTab:AddButton({
+    Name = "🌲 Dark Spawner / GreasyScripts Remodified 🌲",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastefy.app/h6c3EWl4/raw"))()
+    end
+})
+
+-- ===== Misc Tab =====
+local MiscTab = Window:MakeTab({
+    Name = "Misc",
+    Icon = "rbxassetid://4483345998", -- optional icon
+    PremiumOnly = false
+})
+
+MiscTab:AddButton({
+    Name = "Infinite Yield",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/hi0NY0Fv"))()
+    end
+})
+
+MiscTab:AddButton({
+    Name = "Keyboard Script",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Xxtan31/Ata/main/deltakeyboardcrack.txt"))()
+    end
+})
